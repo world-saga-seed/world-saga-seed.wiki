@@ -17,6 +17,10 @@
 
 Prices and limits change, so measure: render one chapter, then type `/usage` in Claude Code (or check the bill) to see what share it took, before you start a volume. The token log (its form is [plan/templates/tokens.md](https://github.com/world-saga-seed/world-saga-seed/blob/master/plan/templates/tokens.md)) records what each step cost on your book.
 
+**Content limits.** The kit runs on Claude Code, so [Anthropic's Usage Policy](https://www.anthropic.com/legal/aup) applies to everything it drafts, and Claude will decline what the policy forbids. Fiction differs in what it is comfortable with (many light novels are written to other sensitivities), so this is said up front rather than found out mid-book. Among other things, no sexual content involving minors is written, whatever the setting: an invented world, a nonhuman species, a different age of consent, or a body that looks older does not change it.
+
+A long book makes this easy to get wrong by accident. Characters grow up across a series, and their cards and sheets hold every age at once, so material from one part of a life can be read beside another. Wherever a scene touches sex or romance, its outline and notes state the parties and their ages, and those ages are true to the story: a label is not a way around the policy. If these limits do not suit your book, use another tool.
+
 **Where your manuscript goes.** As with any Claude Code session, the files Claude reads are sent to Anthropic to be processed, under the terms of your plan; check your account's privacy settings for whether your chats may be used to train models. The kit sends nothing anywhere else: its scripts run on your computer, and the book is copied to an online backup (such as a private GitHub repository) only if you ask.
 
 **During the alpha, until 15 December 2026,** issues, comments and pull requests are open to collaborators only. To comment, ask to be added as a collaborator in the Discord discussion where the alpha was shared; anyone can read, clone and fork the kit meanwhile.
