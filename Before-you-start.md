@@ -21,6 +21,8 @@ Prices and limits change, so measure: render one chapter, then type `/usage` in 
 
 A long book makes this easy to get wrong by accident. Characters grow up across a series, and their cards and sheets hold every age at once, so material from one part of a life can be read beside another. Wherever a scene touches sex or romance, its outline and notes state the parties and their ages, and those ages are true to the story: a label is not a way around the policy. If these limits do not suit your book, use another tool.
 
+**What this leaves open.** Romance between teenagers that is not sexual (a crush, a confession, a first kiss as a coming-of-age beat) is within the limits. So is romance between characters who really are adults, subject to the policy on how explicit it gets. A book whose genre sets its cast at fifteen can age the cast up, or keep its young arcs non-sexual and carry any adult romance after a true time skip, with the ages stated. Calling a childlike character centuries old does not change what is written.
+
 **Where your manuscript goes.** As with any Claude Code session, the files Claude reads are sent to Anthropic to be processed, under the terms of your plan; check your account's privacy settings for whether your chats may be used to train models. The kit sends nothing anywhere else: its scripts run on your computer, and the book is copied to an online backup (such as a private GitHub repository) only if you ask.
 
 **During the alpha, until 15 December 2026,** issues, comments and pull requests are open to collaborators only. To comment, ask to be added as a collaborator in the Discord discussion where the alpha was shared; anyone can read, clone and fork the kit meanwhile.
