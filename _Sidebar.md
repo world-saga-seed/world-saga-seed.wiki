@@ -6,6 +6,7 @@
 - [Working from a phone](Working-from-a-phone)
 
 **Concepts**
+- [The process, stage by stage](The-process)
 - [The big ideas](The-big-ideas)
 - [Glossary](Glossary)
 - [Why plan/](Why-plan)

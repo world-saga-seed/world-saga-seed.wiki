@@ -10,6 +10,7 @@ This wiki is for the writer: what the kit is, why it works the way it does, and 
 
 ## Concepts
 
+- **[The process, stage by stage](The-process):** the whole method on one diagram, with who supplies each part and the three ways it is used.
 - **[The big ideas](The-big-ideas):** reader tests, critics that must quote, planted faults, key frames and tweens.
 - **[Glossary](Glossary):** cards, rulings, marks, key frames, critics, horizons, tasks and waves.
 - **[Why plan/](Why-plan):** how a long book keeps its memory between sessions.
